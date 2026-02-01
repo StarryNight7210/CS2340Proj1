@@ -68,8 +68,6 @@ def report_review(request, id, review_id):
     if request.method == 'GET':
         template_data = {}
         template_data['title'] = 'Report Review'
-        template_data['review'] = review
-        template_data['reporter'] = request.user
         template_data['reported'] = review.reported
         return render(request, 'movies/report_review.html', {'template_data': template_data})
     elif request.method == 'POST' and request.POST['reportername'] != '':

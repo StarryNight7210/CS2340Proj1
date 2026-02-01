@@ -7,14 +7,14 @@
         <h2>Report Review</h2>
         <hr />
         {% if template_data.reported == 'REPORTED' %}
-        <label for="comment">This review has been reported already. Use the navigation bar to leave this page.</label>
-        {% else %} 
+        <label for="comment">This review has already been reported. Use the navigation bar to leave this page.</label>
+        {% else %}
         <form method="POST">
           {% csrf_token %}
           <p>
-            <label for="comment">Display name (to show on page):</label>
+            <label for="comment">Display Name:</label>
             <textarea name="reportername" required
-            class="form-control" id="reportername">{{template_data.reporter }}</textarea>
+            class="form-control" id="reportername"></textarea>
           </p>
           <div class="text-start">
             <button type="submit"
